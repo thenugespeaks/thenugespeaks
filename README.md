@@ -8,21 +8,24 @@
 I'm a software engineer with 25+ years of experience building enterprise web applications and platform integrations for Fortune 500 and federal clients. I own initiatives end-to-end, from solution design through production, with a recent focus on AI-accelerated development.
 
 **Highlights:**
-- 🔗 Architected **30+ live ATS integrations** (Workday, iCIMS, Bullhorn, Oracle, Taleo, SuccessFactors, and more), including one that processed **100,000+ candidates in a single month** and a reusable Bullhorn integration serving **20–30 clients**
-- 💳 Redesigned an e-commerce platform with Stripe payment processing, generating **$500K+ in revenue** in three years
-- 🏛️ Built career platforms for clients including Bank of America, Microsoft, and the FBI
-- ✈️ Enhanced a safety-critical aircraft inspection tracking system that verified airworthiness for private aviation
-- 🛡️ Started my career as a defense contractor with security clearance, building Java applications for the US Army and contributing to an Intrusion Detection System adopted by two government agencies
+- Architected **30+ live ATS integrations** (Workday, iCIMS, Bullhorn, Oracle, Taleo, SuccessFactors, and more), including one that processed **100,000+ candidates in a single month** and a reusable Bullhorn integration serving **20–30 clients**
+- Redesigned an e-commerce platform with Stripe payment processing, generating **$500K+ in revenue** in three years
+- Built career platforms for clients including Bank of America, Microsoft, and the FBI
+- Enhanced a safety-critical aircraft inspection tracking system that verified airworthiness for private aviation
+- Started my career as a defense contractor with security clearance, building Java applications for the US Army and contributing to an Intrusion Detection System adopted by two government agencies
 
 ## What I'm Working On
 
 - 🔧 **Consulting on ATS integrations** at Symphony Talent, connecting an assessment platform with major applicant tracking systems using REST APIs, OAuth, webhooks, Java, and AWS Lambda
 - 🤖 **AI-accelerated development:** using Codex, Google AntiGravity, and Claude Code to speed up refactoring, testing, and delivery
-- 📈 [**Scriptocracy Writing Submissions Tracker:**](https://github.com/thenugespeaks/scriptocracy) a personal project
-- 📈 [**Actor Casting Web Application:**](https://github.com/thenugespeaks/actors-db) a personal project
-- 📈 **Full Stack Stock Quotes Application:** a personal project
-- 📚 **Learning:** Google AI Fundamentals and MuleSoft 4 (Pluralsight)
-- 💼 **Open to new opportunities** in software engineering, integrations, and enterprise SaaS
+
+## Projects
+
+- [**Scriptocracy Writing Submissions Tracker:**](https://github.com/thenugespeaks/scriptocracy) a personal project
+- [**Actor Casting Web Application:**](https://github.com/thenugespeaks/actors-db) a personal project
+- **Full Stack Stock Quotes Application:** a personal project
+- **Learning:** Google AI Fundamentals and MuleSoft 4 (Pluralsight)
+- **Open to new opportunities** in software engineering, integrations, and enterprise SaaS
 
 ## Tools I Use
 

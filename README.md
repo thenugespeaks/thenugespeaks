@@ -18,7 +18,8 @@ I'm a software engineer with 25+ years of experience building enterprise web app
 
 - 🔧 **Consulting on ATS integrations** at Symphony Talent, connecting an assessment platform with major applicant tracking systems using REST APIs, OAuth, webhooks, Java, and AWS Lambda
 - 🤖 **AI-accelerated development:** using Codex, Google AntiGravity, and Claude Code to speed up refactoring, testing, and delivery
-- 📈 [**Actor Casting Web Application:**](https://github.com/thenugespeaks/scriptocracy) a personal project
+- 📈 [**Scriptocracy Writing Submissions Tracker:**](https://github.com/thenugespeaks/scriptocracy) a personal project
+- 📈 [**Actor Casting Web Application:**](https://github.com/thenugespeaks/actors-db) a personal project
 - 📈 **Full Stack Stock Quotes Application:** a personal project
 - 📚 **Learning:** Google AI Fundamentals and MuleSoft 4 (Pluralsight)
 - 💼 **Open to new opportunities** in software engineering, integrations, and enterprise SaaS

@@ -21,6 +21,8 @@ I'm a software engineer with 25+ years of experience building enterprise web app
 
 ## Projects
 
+[**Project Portfolio**](https://github.com/thenugespeaks/software-portfolio/tree/main)
+
 - [**Scriptocracy Writing Submissions Tracker:**](https://github.com/thenugespeaks/scriptocracy) a personal project
 - [**Actor Casting Web Application:**](https://github.com/thenugespeaks/actors-db) a personal project
 - **Full Stack Stock Quotes Application:** a personal project

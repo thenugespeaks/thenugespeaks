@@ -23,6 +23,8 @@ I'm a software engineer with 25+ years of experience building enterprise web app
 
 [**Project Portfolio**](https://github.com/thenugespeaks/software-portfolio/tree/main)
 
+
+- [**Star Party:**](https://github.com/thenugespeaks/software-portfolio/blob/main/README.md#-star-party--live-site) is a cross-platform Flutter app featuring a searchable database of star parties and permanent dark sky sites for amateur astronomers and stargazers.
 - [**Scriptocracy Writing Submissions Tracker:**](https://github.com/thenugespeaks/scriptocracy) a personal project
 - [**Actor Casting Web Application:**](https://github.com/thenugespeaks/actors-db) a personal project
 - **Full Stack Stock Quotes Application:** a personal project

@@ -26,7 +26,7 @@ I'm a software engineer with 25+ years of experience building enterprise web app
 - [**Star Party:**](https://github.com/thenugespeaks/software-portfolio/blob/main/README.md#-star-party--live-site) is a cross-platform Flutter app featuring a searchable database of star parties and permanent dark sky sites for amateur astronomers and stargazers.
 - [**Scriptocracy Writing Submissions Tracker:**](https://github.com/thenugespeaks/software-portfolio/blob/main/README.md#-scriptocracy) Database of theaters, festivals, and contests a playwright has submitted to, tracks each submission's status, and sends automatic reminders so deadlines and follow-ups never slip.
 - [**Actor Casting Web Application:**](https://github.com/thenugespeaks/software-portfolio#-actors-db) Searchable talent casting platform for theaters.
-- **Full Stack Stock Quotes Application:** a personal project
+- [**Full Stack Stock Quotes Application:**](https://github.com/thenugespeaks/software-portfolio#-full-stack-stock-quotes-app) Real-time stock quotes with a personal watchlist. Users look up any ticker, see live price data and charts, and save the stocks they follow to a watchlist that persists between visits.
 - **Learning:** Google AI Fundamentals and MuleSoft 4 (Pluralsight)
 - **Open to new opportunities** in software engineering, integrations, and enterprise SaaS
 

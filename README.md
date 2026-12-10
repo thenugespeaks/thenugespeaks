@@ -26,6 +26,62 @@ for Fortune 500 companies, federal agencies, and SaaS products.
 
 ---
 
+## 🏢 Professional Highlights
+
+> Client work is private. Here's what I've built for the companies I've worked with.
+
+- **ATS integration platform (Symphony Talent).** Designed and built 30+ integrations connecting an assessment platform to major applicant tracking systems with REST APIs, OAuth, webhooks, Java, and AWS Lambda. The Bullhorn integration is one reusable, configurable build that serves 20–30 clients.
+- **E-commerce and payments.** Redesigned the checkout flow and added Stripe payment processing, generating $500K+ in revenue within three years. Earlier, I integrated MeS Payment Systems.
+- **Enterprise career sites (Hodes).** Led architecture for high-traffic recruiting platforms for Bank of America, Microsoft, the FBI, and UTC, and owned the SmartPost recruitment platform end to end.
+- **Defense software (Litton/PRC).** Contributed to a cross-platform intrusion detection system adopted by two government agencies.
+
+---
+
+## 🧰 Tech Toolbox
+
+**Languages & frameworks**<br>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Meteor.js](https://img.shields.io/badge/Meteor-black?style=flat-square&logo=Meteor)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Integrations, cloud & APIs**<br>
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square)
+![OAuth](https://img.shields.io/badge/OAuth-EB5424?style=flat-square&logo=auth0&logoColor=white)
+![Webhooks](https://img.shields.io/badge/Webhooks-6366F1?style=flat-square)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+
+**Databases & platforms**<br>
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Sitecore](https://img.shields.io/badge/Sitecore-EB1F1F?style=flat-square)
+
+**AI-assisted development**<br>
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
+![Google Stitch](https://img.shields.io/badge/Google%20Stitch-1A73E8?style=flat-square&logo=google&logoColor=white)
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🌃 Star Party
@@ -104,62 +160,6 @@ for Fortune 500 companies, federal agencies, and SaaS products.
 
 ---
 
-
-## 🏢 Professional Highlights
-
-> Client work is private. Here's what I've built for the companies I've worked with.
-
-- **ATS integration platform (Symphony Talent).** Designed and built 30+ integrations connecting an assessment platform to major applicant tracking systems with REST APIs, OAuth, webhooks, Java, and AWS Lambda. The Bullhorn integration is one reusable, configurable build that serves 20–30 clients.
-- **E-commerce and payments.** Redesigned the checkout flow and added Stripe payment processing, generating $500K+ in revenue within three years. Earlier, I integrated MeS Payment Systems.
-- **Enterprise career sites (Hodes).** Led architecture for high-traffic recruiting platforms for Bank of America, Microsoft, the FBI, and UTC, and owned the SmartPost recruitment platform end to end.
-- **Defense software (Litton/PRC).** Contributed to a cross-platform intrusion detection system adopted by two government agencies.
-
----
-
-## 🧰 Tech Toolbox
-
-**Languages & frameworks**<br>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Meteor.js](https://img.shields.io/badge/Meteor-black?style=flat-square&logo=Meteor)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Integrations, cloud & APIs**<br>
-![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square)
-![OAuth](https://img.shields.io/badge/OAuth-EB5424?style=flat-square&logo=auth0&logoColor=white)
-![Webhooks](https://img.shields.io/badge/Webhooks-6366F1?style=flat-square)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-
-**Databases & platforms**<br>
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Sitecore](https://img.shields.io/badge/Sitecore-EB1F1F?style=flat-square)
-
-**AI-assisted development**<br>
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
-![Google Stitch](https://img.shields.io/badge/Google%20Stitch-1A73E8?style=flat-square&logo=google&logoColor=white)
-
----
 
 <div align="center">
 

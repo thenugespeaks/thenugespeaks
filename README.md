@@ -31,7 +31,7 @@ for Fortune 500 companies, federal agencies, and SaaS products.
 > Client work is private. Here's what I've built for the companies I've worked with.
 
 - **ATS integration platform (Symphony Talent).** Designed and built 30+ integrations connecting an assessment platform to major applicant tracking systems with REST APIs, OAuth, webhooks, Java, and AWS Lambda. The Bullhorn integration is one reusable, configurable build that serves 20–30 clients.
-- **E-commerce and payments.** Redesigned the checkout flow and added Stripe payment processing, generating $500K+ in revenue within three years. Earlier, I integrated MeS Payment Systems.
+- **E-commerce and payments.** Redesigned the checkout flow and added [Stripe payment processing](https://www.symphonytalent.com/solutions/assessments-plans-pricing/), generating $500K+ in revenue within three years. Earlier, I integrated MeS Payment Systems.
 - **Enterprise career sites (Hodes).** Led architecture for high-traffic recruiting platforms for Bank of America, Microsoft, the FBI, and UTC, and owned the SmartPost recruitment platform end to end.
 - **Defense software (Litton/PRC).** Contributed to a cross-platform intrusion detection system adopted by two government agencies.
 

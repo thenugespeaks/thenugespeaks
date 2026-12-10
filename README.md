@@ -118,9 +118,10 @@ for Fortune 500 companies, federal agencies, and SaaS products.
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
 
 ▶️ **[Watch the 12-minute demo](https://www.youtube.com/watch?v=93nW1sh3V8I)**
-<!-- Add when ready:  &nbsp;·&nbsp; 🌐 **[Live site](https://...)** &nbsp;·&nbsp; 💻 **[Source code](https://github.com/thenugespeaks/...)** -->
 
 <a href="https://www.youtube.com/watch?v=93nW1sh3V8I"><img src="https://img.youtube.com/vi/93nW1sh3V8I/maxresdefault.jpg" alt="Scriptocracy demo video" width="70%"></a>
+
+💻 **[Source code](https://github.com/thenugespeaks/scriptocracy)** 
 
 ---
 

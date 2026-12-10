@@ -82,8 +82,6 @@ for Fortune 500 companies, federal agencies, and SaaS products.
 
 <a href="https://www.youtube.com/watch?v=4W-aW_Xecs0"><img src="https://img.youtube.com/vi/4W-aW_Xecs0/maxresdefault.jpg" alt="Actors DB demo video" width="70%"></a>
 
-
-<!-- ─── Stock Quotes App: uncomment when screenshots and links are ready ───
 ---
 
 ### 📈 Full-Stack Stock Quotes App
@@ -95,18 +93,17 @@ for Fortune 500 companies, federal agencies, and SaaS products.
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-▶️ **[Video demo](https://youtu.be/...)** &nbsp;·&nbsp; 🌐 **[Live site](https://...)** &nbsp;·&nbsp; 💻 **[Source code](https://github.com/thenugespeaks/...)**
+🌐 **[Live site](https://marketcap.thenugespeaks.workers.dev)** &nbsp;·&nbsp; 💻 **[Source code](https://github.com/thenugespeaks/marketcap)**
 
 <table>
   <tr>
-    <td width="33%"><img src="./stocks-1.png" alt="Stock app quote search"></td>
-    <td width="33%"><img src="./stocks-2.png" alt="Stock app price chart"></td>
-    <td width="33%"><img src="./stocks-3.png" alt="Stock app watchlist"></td>
+    <td width="33%"><img src="https://github.com/thenugespeaks/marketcap/blob/main/screenshots/01-homepage.png" alt="Stock app home page"></td>
+    <td width="33%"><img src="https://github.com/thenugespeaks/marketcap/blob/main/screenshots/03-stock-detail.png" alt="Stock detail page"></td>
   </tr>
 </table>
-──────────────────────────────────────────────────────────────────────── -->
 
 ---
+
 
 ## 🏢 Professional Highlights
 
